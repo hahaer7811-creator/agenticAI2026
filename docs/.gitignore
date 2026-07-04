@@ -1,0 +1,7 @@
+# Slide build artifacts and local environments
+slides/build/
+slides/.venv/
+slides/scripts/__pycache__/
+
+# macOS metadata
+.DS_Store
